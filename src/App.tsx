@@ -738,10 +738,10 @@ function App() {
             <div className="flex items-center">
               <Mail className="w-6 h-6 text-brown mr-6" />
               <a
-                href="mailto:effatnaaz03@outlook.com"
+                href="mailto:effatn99@outlook.com"
                 className="text-white/80 font-light hover:text-white transition-colors"
               >
-                effatnaaz03@outlook.com
+                effatn99@gmail.com
               </a>
             </div>
           </div>
